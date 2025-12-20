@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="3d00e3e85f1e47318aaa797a41d0d644" Name="Diagram1">
+        <EntityTypeShape EntityType="AdsDBModel.Ads" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="AdsDBModel.AdStatus" Width="1.5" PointX="0.75" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="AdsDBModel.AdTypes" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="AdsDBModel.Categories" Width="1.5" PointX="0.75" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="AdsDBModel.Cities" Width="1.5" PointX="0.75" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="AdsDBModel.Users" Width="1.5" PointX="0.75" PointY="12.375" IsExpanded="true" />
+        <AssociationConnector Association="AdsDBModel.FK_Ads_AdStatus" ManuallyRouted="false" />
+        <AssociationConnector Association="AdsDBModel.FK_Ads_AdTypes" ManuallyRouted="false" />
+        <AssociationConnector Association="AdsDBModel.FK_Ads_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="AdsDBModel.FK_Ads_Cities" ManuallyRouted="false" />
+        <AssociationConnector Association="AdsDBModel.FK_Ads_Users" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
